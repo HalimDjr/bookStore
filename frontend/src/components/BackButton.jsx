@@ -6,9 +6,10 @@ const BackButton = ({ destination = '/' }) => {
     <div className='flex'>
       <Link
         to={destination}
-        className='bg-sky-800 text-white px-4 py-1 rounded-lg w-fit'
+        className='group inline-flex items-center gap-2 px-5 py-3 bg-white border-2 border-gray-300 text-gray-700 font-semibold rounded-xl hover:border-blue-500 hover:bg-blue-50 hover:text-blue-700 transition-all duration-200 shadow-sm hover:shadow-md'
       >
-        <BsArrowLeft className='text-2xl' />
+        <BsArrowLeft className='text-xl group-hover:-translate-x-1 transition-transform duration-200' />
+        <span className='hidden sm:inline'>Retour</span>
       </Link>
     </div>
   );
